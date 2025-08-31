@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Loja de Jogos </title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Fredoka', sans-serif;
+      background-color: #44444433;
+    }
+
+    header {
+      background-color: #5a5a5a;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px #000000;
+    }
+
+    .caixa {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: left;
+      padding: 30px;
+    }
+
+    .menu {
+      background-color: #7574742d;
+      border-radius: 10px;
+      margin: 20px;
+      width: 250px;
+      text-align: center;
+      box-shadow: 6px 6px #000000;
+      transition: transform 0.3s;
+    }
+
+    .menu:hover {
+      transform: scale(1.05);
+    }
+
+    .menu img {
+      border-radius: 20px 20px 0 0;
+      width: 50%;
+      height: 160px;
+    }
+
+    .menu h3 {
+      margin: 15px 0 5px;
+      color: #000000;
+    }
+
+    .menu p {
+      font-size: 0.95rem;
+      margin: 10px;
+    }
+
+    .preco {
+      color: #ff0909;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .botao {
+      background-color: #6c5ce7;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      text-decoration: none;
+      display: inline-block;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .botao:hover {
+      background-color: #0c0c0c;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    
+    <h1> O Mundo dos Jogos </h1>
+    <p>Compre aqui seu novo jogo</p>
+
+  </header>
+  
+  <div class="caixa">
+
+    <div class="menu">
+      <img src="img/tlous.jpg" alt="the last of us 2">
+      <h3>The Last of Us 2</h3>
+      <p class="preco">R$ 350,00</p>
+      <a class="botao" href="#">Comprar</a>
+    </div>
+
+    <div class="menu">
+      <img src="img/fifa.jpg" alt="Fifa">
+      <h3>EA FC 25</h3>
+      <p class="preco">R$ 150,00</p>
+      <a class="botao" href="#">Comprar</a>
+    </div>
+
+    <div class="menu">
+      <img src="img/spider.jpg" alt="spiderman2">
+      <h3>Spider Man 2 </h3>
+      <p class="preco">R$ 250,00</p>
+      <a class="botao" href="#">Comprar</a>
+    </div>
+
+    <div class="menu">
+      <img src="img/black.webp" alt="blackmyth">
+      <h3>Black Myth Wukong</h3>
+      <p class="preco">R$ 300,00</p>
+      <a class="botao" href="#">Comprar</a>
+    </div>
+
+    <div class="menu">
+      <img src="img/ghost.jpg" alt="ghost">
+      <h3> Ghost of Tsushima </h3>
+      <p class="preco">R$ 300,00</p>
+      <a class="botao" href="#">Comprar</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
